@@ -60,7 +60,6 @@ class SkipProbe(Exception):
     """
 
 
-
 @dataclass(frozen=True)
 class Probe:
     """How to exercise one tool and what counts as a working answer.
