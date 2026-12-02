@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.11.1](https://github.com/shigechika/entraadm-mcp/compare/v1.11.0...v1.11.1) (2026-12-02)
+
+
+### Bug Fixes
+
+* sync the smoke-test engine ([#49](https://github.com/shigechika/entraadm-mcp/issues/49)) ([16f16aa](https://github.com/shigechika/entraadm-mcp/commit/16f16aa12993d39526c66f660fae4130dd9e4d6c))
+
 ## [1.11.0](https://github.com/shigechika/entraadm-mcp/compare/v1.10.1...v1.11.0) (2026-11-14)
 
 
